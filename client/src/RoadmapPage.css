@@ -1,0 +1,113 @@
+  /* RoadmapPage.css */
+
+/* Main container with a colored border on all four sides */
+.roadmap-container {
+    padding: 40px;
+    background-color: #fff;
+       border-radius: 12px;
+    margin: 40px auto;
+    max-width: 900px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+  
+  .roadmap-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+  }
+  
+  /* List container */
+  .roadmap-steps {
+    padding-left: 0;
+    margin: 0;
+    list-style: none;
+  }
+  
+  .roadmap-step {
+    position: relative;
+    padding: 15px 20px 15px 50px; /* Extra space on the left for the arrow */
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease;
+    font-size: 1.1rem;
+  }
+  
+  .roadmap-step:hover {
+    background-color: #f1f1f1;
+  }
+  
+  /* Arrow pointing to the point */
+  .roadmap-step::before {
+    content: "➤"; /* Simple arrow */
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    color: #0a0a0a; /* Color for the arrow */
+  }
+  
+
+
+
+
+
+  /* RoadmapPage.css */
+
+/* Main container with a border on all four sides and a colored left border */
+.roadmap-container {
+    padding: 40px;
+    background-color: #fff;
+    border: 2px solid #ccc; /* Light border on all four sides */
+    border-left: 10px solid; /* Left side border with dynamic color */
+    border-radius: 12px;
+    margin: 40px auto;
+    max-width: 900px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+  
+  .roadmap-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+  }
+  
+  /* List container */
+  .roadmap-steps {
+    padding-left: 0;
+    margin: 0;
+    list-style: none;
+  }
+  
+  .roadmap-step {
+    position: relative;
+    padding: 15px 20px 15px 50px; /* Extra space on the left for the arrow */
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease;
+    font-size: 1.1rem;
+  }
+  
+  .roadmap-step:hover {
+    background-color: #f1f1f1;
+  }
+  
+  /* Arrow pointing to the point */
+  .roadmap-step::before {
+    content: "➤"; /* Simple arrow */
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    color: #0b0c0b; /* Color for the arrow */
+  }
+  

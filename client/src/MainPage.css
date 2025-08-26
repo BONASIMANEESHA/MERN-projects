@@ -1,0 +1,297 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css');
+.main-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: navy;
+    background-color: #fff;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+  }
+  
+  .nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+  }
+  
+  .nav-links a:hover {
+    text-decoration: underline;
+  }
+  
+  .main-content {
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .main-content h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  .main-content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: black;
+  }
+  
+  .main-image {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+
+
+  .nav-links button {
+    background: none;
+    border: none;
+    color: white;
+    font-weight: 600;
+    margin-left: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .nav-links button:hover {
+    text-decoration: underline;
+  }
+  
+  .about-section {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+  }
+  
+  .about-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+  
+  .about-section p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    color:black;
+    line-height: 1.6;
+  }
+  
+  .about-section {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+  transition: background-color 0.4s ease;
+}
+
+.about-section:hover {
+  background-color: #e0f7ff; /* Light blue on hover */
+}
+
+
+.contact-section {
+    padding: 20px;
+    background-color: #f4f4f4;
+    margin-top: 40px;
+    text-align: center;
+  }
+  
+  .contact-section h2 {
+    font-size: 2em;
+  }
+  
+  .contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .contact-item {
+    text-align: center;
+  }
+  
+  .contact-item i {
+    font-size: 2em;
+    color: black;
+    margin-bottom: 10px;
+  }
+  
+  .contact-item p {
+    font-size: 1.2em;
+  }
+  
+  /* Add Font Awesome if not already added */
+  .book-suggestions {
+    margin-top: 40px;
+  }
+  
+  .book-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .book-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  }
+  
+  .book-card h3 {
+    margin-top: 0;
+  }
+  
+  .book-card p {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .book-image {
+    width: 100%;
+    height: auto;
+    max-width: 150px; /* You can change the size */
+    margin-top: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .read-more-btn {
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  
+  .read-more-btn:hover {
+    background-color: #0056b3;
+  }
+
+  .profile-container {
+    position: relative;
+    display: inline-block;
+    margin-left: 1rem;
+  }
+  
+  .profile-icon {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    cursor: pointer;
+    font-size: 18px;
+  }
+  
+  .profile-dropdown {
+    position: absolute;
+    right: 0;
+    top: 50px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+  }
+  
+  .profile-dropdown button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    margin-top: 5px;
+    cursor: pointer;
+  }
+  
+  .login-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    z-index: 1000;
+    animation: slideDown 0.5s ease forwards;
+  }
+  
+  @keyframes slideDown {
+    from {
+      transform: translateY(-100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(100px);
+      opacity: 1;
+    }
+  }
+  
+  .login-form {
+    background: white;
+    padding: 3px;
+    border-radius: 10px;
+    margin-top: 100px;
+    width: 300px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    text-align: center;
+  }
+  
+  .login-form h2 {
+    margin-bottom: 1px;
+    text-align: center;
+  }
+  
+  .login-form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 1px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  .login-form button {
+    background-color:blue;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .login-form button:hover {
+    background-color: blue;
+  }
+  .register-link {
+    margin-top: 15px;
+    font-size: 0.9em;
+  }
+  .register-link a {
+    color: blue;
+    text-decoration: none;
+  }
+  .register-link a:hover {
+    text-decoration: underline;
+  }
+  

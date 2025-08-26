@@ -1,0 +1,44 @@
+/* StudyTips.css */
+.study-tips {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .tips-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .tip-card {
+    width: 300px;
+    padding: 15px;
+    border: 1px solid #cfcfcf;
+    border-radius: 12px;
+    background-color: #fefefe;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+  }
+  
+  .tip-card:hover {
+    transform: scale(1.03);
+    border-color: #00bfa5;
+  }
+  
+  .tip-card h3 {
+    color: #00bfa5;
+    margin-bottom: 10px;
+  }
+  
+  .tip-card ul {
+    list-style-type: disc;
+    text-align: left;
+    padding-left: 20px;
+  }
+  
+  .tip-card li {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+  }
+  
