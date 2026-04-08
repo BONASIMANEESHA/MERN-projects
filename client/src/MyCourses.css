@@ -1,0 +1,29 @@
+.mycourses-page {
+  padding: 30px;
+  background: #f4f6f9;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.mycourses-page h1 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.mycourses-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.mycourse-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.empty-msg {
+  color: #475569;
+  font-size: 16px;
+}

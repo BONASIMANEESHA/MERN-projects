@@ -1,0 +1,61 @@
+.courses-page {
+  padding: 30px;
+  background: #f4f6f9;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.courses-page h1 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.courses-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.course-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.course-card h3 {
+  margin-bottom: 8px;
+}
+
+.course-card p {
+  font-size: 14px;
+  color: #475569;
+}
+
+.level {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 4px 10px;
+  background: #e0e7ff;
+  color: #1d4ed8;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.enroll-btn {
+  width: 100%;
+  padding: 8px;
+  background: #16a34a;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.enroll-btn:hover {
+  background: lightblue;
+}
+.enrolled {
+  background: #16a34a;
+  cursor: not-allowed;
+}

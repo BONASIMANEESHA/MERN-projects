@@ -36,22 +36,6 @@ app.post('/register', async (req, res) => {
   res.json({ status: 'ok' });
 });
 
-// app.post('/login', async (req, res) => {
-//   const { email, password } = req.body;
-//   const user = await User.findOne({ email });
-
-//   if (!user) {
-//     return res.json({ status: 'error', error: 'User not found' });
-//   }
-
-//   const isPasswordValid = await bcrypt.compare(password, user.password);
-//   if (!isPasswordValid) {
-//     return res.json({ status: 'error', error: 'Invalid password' });
-//   }
-
-//   const token = jwt.sign({ email: user.email }, 'secret123');
-//   res.json({ status: 'ok', token });
-// });
 
 app.post('/login', async (req, res) => {
   const { email, password } = req.body;

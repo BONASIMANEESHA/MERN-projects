@@ -1,11 +1,11 @@
 import React from 'react';
-import { useNavigate, useLocation } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import './TestInstructionsPage.css';
 
 const TestInstructionsPage = () => {
   const navigate = useNavigate();
-  const location = useLocation();
-  const { domain, progress } = location.state || {};
+ // const location = useLocation();
+  //const { domain, progress } = location.state || {};
 
   return (
     <div className="instructions-container">
@@ -20,18 +20,25 @@ const TestInstructionsPage = () => {
       </div>
 
       <div className="start-test-btn-container">
-        <button 
-          onClick={() => {
-            if (domain && progress) {
-              navigate('/test', { state: { domain, progress } });
-            } else {
-              alert("Missing test data. Please go back and select domain/progress.");
-            }
-          }} 
-          className="start-test-btn"
-        >
-          Start Test
-        </button>
+        <button
+  onClick={() => navigate("/test")}
+  className="start-test-btn"
+  style={{
+    padding: "12px 25px",
+    backgroundColor: "#2563eb",
+    color: "white",
+    border: "none",
+    borderRadius: "8px",
+    fontSize: "16px",
+    cursor: "pointer",
+    transition: "0.2s",
+  }}
+  onMouseOver={(e) => (e.currentTarget.style.backgroundColor = "#1d4ed8")}
+  onMouseOut={(e) => (e.currentTarget.style.backgroundColor = "#2563eb")}
+>
+  Start Test
+</button>
+
       </div>
     </div>
   );

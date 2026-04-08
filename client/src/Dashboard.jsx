@@ -1,129 +1,297 @@
-import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
-import './Dashboard.css';
 
-// Importing images from assets folder
-import book1 from './assets/book1.jpg';
-import book2 from './assets/book2.jpg';
-import book3 from './assets/book3.jpg';
-import book4 from './assets/book4.jpg';
-import book5 from './assets/book5.jpg';
-import book6 from './assets/book6.jpg';
-import book7 from './assets/book7.jpg';
-import book8 from './assets/book8.jpeg';
-import book9 from './assets/book9.jpg';
 
-const allBooks = [
-  {
-    title: "Learning React",
-    image: book1,
-    link: "https://archive.org/download/OceanofPDF.comTheAlchemist/_OceanofPDF.com_The_Alchemist.pdf"
-  },
-  {
-    title: "The Alchemist",
-    image: book2,
-    link: "https://ia801006.us.archive.org/13/items/OceanofPDF.comTheAlchemist/_OceanofPDF.com_The_Alchemist.pdf"
-  },
-  {
-    title: "JavaScript: The Good Parts",
-    image: book3,
-    link: "https://andersonguelphjs.github.io/OReilly_JavaScript_The_Good_Parts_May_2008.pdf"
-  },
-  {
-    title: "The Alchemist (Story)",
-    image: book4,
-    link: "https://example.com/the-alchemist"
-  },
-  {
-    title: "Harry Potter and the Sorcerer's Stone",
-    image: book5,
-    link: "https://hazidesaratcollege.ac.in/library/uploads/85jkr_harrypotter_1.pdf"
-  },
-  {
-    title: "The Great Gatsby",
-    image: book6,
-    link: "https://www.planetebook.com/free-ebooks/the-great-gatsby.pdf"
-  },
-  {
-    title: "Core JAVA",
-    image: book7,
-    link: "/https://www.iitk.ac.in/esc101/share/downloads/javanotes5.pdf"
-  },
-  {
-    title: "Python",
-    image: book8,
-    link: "https://assets.openstax.org/oscms-prodcms/media/documents/Introduction_to_Python_Programming_-_WEB.pdf"
-  },
-  {
-    title: "Jungle Book",
-    image: book9,
-    link: "https://www.gutenberg.org/files/236/236-h/236-h.htm"
-  }
-];
+// import React, { useState, useEffect } from "react";
+// import { useNavigate } from "react-router-dom";
+// import "./Dashboard.css";
+
+// const Dashboard = () => {
+//   const navigate = useNavigate();
+//   const [activeSection, setActiveSection] = useState("courses");
+
+// const username =
+//   localStorage.getItem("userEmail")?.split("@")[0] || "Student";
+
+
+//   useEffect(() => {
+//     const token = localStorage.getItem("token");
+//     if (!token) navigate("/login");
+//   }, [navigate]);
+
+//   const [courses, setCourses] = useState([]);
+
+//   useEffect(() => {
+//     const enrolled =
+//       JSON.parse(localStorage.getItem("enrolledCourses")) || [];
+
+//     const coursesWithProgress = enrolled.map(course => ({
+//       ...course,
+//       progress: course.progress || 0,
+//     }));
+
+//     setCourses(coursesWithProgress);
+//   }, []);
+
+//   // ✅ SKIP COURSE
+//   const handleSkip = (id) => {
+//     const updatedCourses = courses.filter(course => course.id !== id);
+//     setCourses(updatedCourses);
+//     localStorage.setItem("enrolledCourses", JSON.stringify(updatedCourses));
+//   };
+
+//   return (
+//     <div className="student-dashboard">
+     
+//      <h1 className="welcome">
+//   Welcome {username} 👋
+// </h1>
+
+
+//       {/* HORIZONTAL MENU */}
+//       <div className="horizontal-menu">
+//         <div
+//           className={`menu-card ${activeSection === "courses" ? "active" : ""}`}
+//           onClick={() => setActiveSection("courses")}
+//         >
+//           My Courses
+//         </div>
+
+//         <div
+//           className={`menu-card ${activeSection === "quizzes" ? "active" : ""}`}
+//           onClick={() => setActiveSection("quizzes")}
+//         >
+//           Quizzes
+//         </div>
+
+//         <div
+//           className={`menu-card ${activeSection === "tests" ? "active" : ""}`}
+//           onClick={() => setActiveSection("tests")}
+//         >
+//           Tests
+//         </div>
+
+//         <div
+//           className={`menu-card ${activeSection === "actions" ? "active" : ""}`}
+//           onClick={() => setActiveSection("actions")}
+//         >
+//           Quick Actions
+//         </div>
+//       </div>
+
+//       {/* CONTENT AREA */}
+//       <div className="content-area">
+//         {/* COURSES */}
+//         {activeSection === "courses" && (
+//           <>
+//             <h2>Enrolled Courses</h2>
+//             <div className="course-list">
+//               {courses.map((course) => (
+//                 <div key={course.id} className="course-card">
+//                   <h3>{course.title}</h3>
+//                   <p>Progress: {course.progress}%</p>
+
+//                   <div style={{ display: "flex", gap: "10px" }}>
+//                     <button onClick={() => navigate(`/course/${course.id}`)}>
+//                       Continue
+//                     </button>
+
+//                     {/* SKIP BUTTON */}
+//                     <button
+//                       className="skip-btn"
+//                       onClick={() => handleSkip(course.id)}
+//                     >
+//                       Skip
+//                     </button>
+//                   </div>
+//                 </div>
+//               ))}
+//             </div>
+//           </>
+//         )}
+
+//         {/* QUIZZES */}
+//         {activeSection === "quizzes" && (
+//           <>
+//             <h2>Quizz</h2>
+//             <button class="button" onClick={() => navigate("/quiz")}>
+//               Start Quiz
+//             </button>
+//           </>
+//         )}
+
+//         {/* TESTS */}
+//         {activeSection === "tests" && (
+//           <>
+//             <h2>Tests</h2>
+//             <button onClick={() => navigate("/test-instructions")}>
+//               Start Test
+//             </button>
+//           </>
+//         )}
+
+//         {/* QUICK ACTIONS */}
+//         {activeSection === "actions" && (
+//           <>
+//             <h2>Quick Actions</h2>
+//             <div className="action-buttons">
+//               <button onClick={() => navigate("/courses")}>View Courses</button>
+//               <button onClick={() => navigate("/progress")}>My Progress</button>
+//               <button onClick={() => navigate("/profile")}>Profile</button>
+//             </div>
+//           </>
+//         )}
+//       </div>
+//     </div>
+//   );
+// };
+
+// export default Dashboard;
+
+
+import React, { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
+import { CircularProgressbar, buildStyles } from "react-circular-progressbar";
+import "react-circular-progressbar/dist/styles.css";
+import "./Dashboard.css";
 
 const Dashboard = () => {
-  const [domain, setDomain] = useState('');
-  const [progress, setProgress] = useState('');
   const navigate = useNavigate();
+  const [activeSection, setActiveSection] = useState("courses");
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    // Validation to ensure both domain and progress are filled
-    if (!domain || !progress.trim()) {
-      alert('Please select a domain and provide your progress.');
-      return;
-    }
-    navigate('/results', {
-      state: { domain, progress, studentName: 'Student' }
-    });
-    
-  
+  const username =
+    localStorage.getItem("userEmail")?.split("@")[0] || "Student";
+
+  const [courses, setCourses] = useState([]);
+
+  useEffect(() => {
+    const token = localStorage.getItem("token");
+    if (!token) navigate("/login");
+  }, [navigate]);
+
+  useEffect(() => {
+    const enrolled =
+      JSON.parse(localStorage.getItem("enrolledCourses")) || [];
+
+    const coursesWithProgress = enrolled.map((course) => ({
+      ...course,
+      progress: course.progress || 0,
+    }));
+
+    setCourses(coursesWithProgress);
+  }, []);
+
+  const handleSkip = (id) => {
+    const updatedCourses = courses.filter((course) => course.id !== id);
+    setCourses(updatedCourses);
+    localStorage.setItem("enrolledCourses", JSON.stringify(updatedCourses));
   };
 
   return (
-    <div className="dashboard-wrapper">
-      <div className="dashboard-card">
-        <h2>Hello, Student!</h2>
-        <p>Here’s your learning summary 👇</p>
+    <div className="student-dashboard">
+      <h1 className="welcome">Welcome {username} 👋</h1>
 
-        <form onSubmit={handleSubmit} className="form-section">
-          <label>Select Domain:</label>
-          <select value={domain} onChange={(e) => setDomain(e.target.value)} required>
-            <option value="">--Choose Domain--</option>
-            <option value="Web Development">Web Development</option>
-            <option value="AI & ML">AI & ML</option>
-            <option value="Data Science">Data Science</option>
-            <option value="React JS">React JS</option>
-            <option value="Java">Java</option>
-            <option value="Python">Python</option>
-          </select>
-
-          <label>Enter your progress:</label>
-          <select value={progress} onChange={(e) => setProgress(e.target.value)} required>
-            <option value="">--Choose level--</option>
-            <option value="starting">Easy</option>
-            <option value=" medium">Medium</option>
-            <option value="advanced">Advanced</option>
-          </select>
-
-          <button type="submit" className="action-btn">Save Progress</button>
-        </form>
+      {/* HORIZONTAL MENU */}
+      <div className="horizontal-menu">
+        <div
+          className={`menu-card ${activeSection === "courses" ? "active" : ""}`}
+          onClick={() => setActiveSection("courses")}
+        >
+          My Courses
+        </div>
+        <div
+          className={`menu-card ${activeSection === "quizzes" ? "active" : ""}`}
+          onClick={() => setActiveSection("quizzes")}
+        >
+          Quizzes
+        </div>
+        <div
+          className={`menu-card ${activeSection === "tests" ? "active" : ""}`}
+          onClick={() => setActiveSection("tests")}
+        >
+          Tests
+        </div>
+        <div
+          className={`menu-card ${activeSection === "actions" ? "active" : ""}`}
+          onClick={() => setActiveSection("actions")}
+        >
+          Quick Actions
+        </div>
       </div>
 
-      {/* Book Suggestions BELOW the form */}
-      <div className="book-suggestion-section">
-        <h3>📚 Suggested for you</h3>
-        <div className="book-cards-container">
-          {allBooks.map((book, index) => (
-            <div className="book-card" key={index}>
-              <img src={book.image} alt={book.title} className="book-image" />
-              <h4>{book.title}</h4>
-              <a href={book.link} target="_blank" rel="noopener noreferrer">
-                <button className="read-more-btn">Read Now</button>
-              </a>
+      {/* CONTENT AREA */}
+      <div className="content-area">
+        {/* COURSES */}
+        {activeSection === "courses" && (
+          <>
+            <h2>Enrolled Courses</h2>
+            <div className="course-list">
+              {courses.map((course) => (
+                <div key={course.id} className="course-card">
+                  <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
+                    <div style={{ width: 60, height: 60 }}>
+                      <CircularProgressbar
+                        value={course.progress}
+                        text={`${course.progress}%`}
+                        styles={buildStyles({
+                          textSize: "28px",
+                          textColor: "#111827",
+                          pathColor: "#2563eb",
+                          trailColor: "#d1d5db",
+                        })}
+                      />
+                    </div>
+                    <div>
+                      <h3>{course.title}</h3>
+                    </div>
+                  </div>
+
+                  <div style={{ display: "flex", gap: "10px", marginTop: "10px" }}>
+                    <button onClick={() => navigate(`/course/${course.id}`)}>
+                      Continue
+                    </button>
+                    <button
+                      className="skip-btn"
+                      onClick={() => handleSkip(course.id)}
+                    >
+                      Skip
+                    </button>
+                  </div>
+                </div>
+              ))}
             </div>
-          ))}
-        </div>
+          </>
+        )}
+
+        {/* QUIZZES */}
+        {activeSection === "quizzes" && (
+          <>
+            <h2>Quizzes</h2>
+            <button className="start-btn" onClick={() => navigate("/quiz")}>
+              Start Quiz
+            </button>
+          </>
+        )}
+
+        {/* TESTS */}
+        {activeSection === "tests" && (
+          <>
+            <h2>Tests</h2>
+            <button className="start-btn" onClick={() => navigate("/test-instructions")}>
+              Start Test
+            </button>
+          </>
+        )}
+
+        {/* QUICK ACTIONS */}
+        {activeSection === "actions" && (
+          <>
+            <h2>Quick Actions</h2>
+            <div className="action-buttons">
+              <button onClick={() => navigate("/courses")}>View Courses</button>
+              <button onClick={() => navigate("/progress")}>My Progress</button>
+              <button onClick={() => navigate("/profile")}>Profile</button>
+            </div>
+          </>
+        )}
       </div>
     </div>
   );

@@ -1,0 +1,90 @@
+.profile-page {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.profile-page h1 {
+  color: #1e293b;
+  margin-bottom: 30px;
+}
+
+.profile-card {
+  background: #ffffff;
+  max-width: 600px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-pic-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #2563eb;
+}
+
+.profile-info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.profile-info label {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.profile-info input,
+.profile-info select {
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  margin-top: 5px;
+  font-size: 16px;
+}
+
+.save-btn,
+.back-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.save-btn {
+  background-color: #2563eb;
+}
+
+.save-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.back-btn {
+  background-color: #16a34a;
+}
+
+.back-btn:hover {
+  background-color: #15803d;
+}

@@ -1,139 +1,59 @@
-.test-page-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    background-color: #f0f4f8;
-  }
-  
-  .test-box {
-    background-color: #ffffff;
-    border: 2px solid #2ecc71; /* Green border */
-    padding: 20px;
-    border-radius: 10px;
-    max-width: 800px;
-    width: 100%;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  }
-  
-  h2 {
-    font-size: 28px;
-    color: #2c3e50;
-    margin-bottom: 20px;
-  }
-  
-  .question {
-    margin-bottom: 20px;
-  }
-  
-  .question h3 {
-    font-size: 20px;
-    color: #2c3e50;
-  }
-  
-  .options {
-    display: flex;
-    flex-direction: row; /* Arrange options in a row */
-    flex-wrap: wrap;
-  }
-  
-  .options label {
-    display: flex;
-    align-items: center;
-    margin-right: 20px;
-    margin-bottom: 10px;
-  }
-  
-  .options input {
-    margin-right: 10px;
-    cursor: pointer;
-    appearance: none; /* Remove default radio button */
-    width: 20px;
-    height: 20px;
-    border: 2px solid #34495e;
-    border-radius: 50%;
-    position: relative;
-    transition: all 0.3s ease;
-  }
-  
-  .options input:checked {
-    border-color: blue;
-  }
-  
-  .options input:checked::after {
-    content: '';
-    position: absolute;
-    top: 4px;
-    left: 4px;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background-color: blue; /* Blue dot when selected */
-  }
-  
-  .submit-btn-container {
-    text-align: center;
-    margin-top: 20px;
-  }
-  
-  .submit-btn {
-    background-color: green;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-  }
-  
-  .submit-btn:hover {
-    background-color: #74b9ff;
-  }
-  
-  .performance-feedback {
-    margin-top: 20px;
-    text-align: center;
-  }
-  
-  .performance-feedback h3 {
-    font-size: 24px;
-    color: #2c3e50;
-  }
-  
-  .performance-feedback p {
-    font-size: 18px;
-    color: #34495e;
-  }
-  
-  .performance-feedback p:first-child {
-    font-weight: bold;
-  }
-  
-  .performance-feedback .correct-answer {
-    color: green;
-    font-size: 18px;
-    font-weight: bold;
-  }
-  
-  .performance-feedback .wrong-answer {
-    color: red;
-    font-size: 18px;
-    font-weight: bold;
-  }
-  
-  .performance-feedback .keep-learning {
-    color: #e74c3c; /* Red color for keep learning message */
-    font-size: 16px;
-    font-weight: bold;
-  }
-  
-  .correct-icon {
-    color: green;
-    font-size: 20px;
-  }
-  
-  .wrong-icon {
-    color: red;
-    font-size: 20px;
-  }
-  
+.dummy-test-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  margin: 20px 0;
+}
+
+.option-btn {
+  padding: 10px 15px;
+  margin: 6px 0;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.option-btn:hover {
+  background: #1d4ed8;
+}
+
+.option-btn.selected {
+  background: #1e40af;
+}
+
+.next-btn {
+  padding: 10px 20px;
+  background: #16a34a;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.next-btn:hover {
+  background: #15803d;
+}
+
+h2 {
+  color: #1e293b;
+}
+
+p {
+  color: #475569;
+}
